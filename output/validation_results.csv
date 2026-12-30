@@ -1,0 +1,3 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal valid input,"All required columns present, dataset not empty",PASS,T02,Empty or missing input
+Dataset has data,PASS,T03,Constraint violation: duplicate document ID,No duplicates - OK,PASS
